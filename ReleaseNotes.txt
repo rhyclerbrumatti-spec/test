@@ -1,0 +1,15 @@
+Released Version: 04.52.00.0011
+Release Notes For ClickShare Desktop App
+=================================================
+- Dependency
+    * For optimal performance, we suggest using this App with Base Unit firmware version 2.27.1 (ClickShare Conference/Present/Bars) and 4.4 (ClickShare Hub) once available.
+    * App-based conference driver installed prior to 4.28 (4.27 and backwards) is required to perform another MSI installation. To prevent an abnormal behavior in room speakerphone. 
+
+--------------------------------------
+What's New
+1. Enhanced the application security.
+2. Improved stability when sharing a screen or application window, resolving an issue that could cause the app to close unexpectedly.
+3. ClickShare PresentSense, Calendar Integration and the ClickShare Beta Program features have been retired and are no longer available in the ClickShare Desktop App.
+
+--------------------------------------
+- FAQ: https://www.barco.com/eu-en/support/clickshare-app/knowledge-base
